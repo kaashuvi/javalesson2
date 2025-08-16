@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>  
+<head>
+    <title>Objects</title>
+</head>
+<body>
+    <h1 id="result"></h1>
+<script>
+
+    var player = {
+        name: Y,
+        age: 30,
+        nationality: India,
+        clubs: ["V", "Y", "K"],
+        height: "5.8",
+    }
+    var nation = player.clubs
+    for (i = 0; i < nation.length; i++) {
+        var result = "Neymar played in" + nation[i] + "<br>"
+        document.write(result)
+    }
+
+    document.getElementById("result").innerHTML = nation
+
+    player.age = 36
+    console.log(player)
+
+    console.log(Object.keys(player))
+     console.log(Object.values(player))
+      console.log(Object.entries(player))
+      console.log (player.hasOwnProperty('age'))
+</script>
+
+
+</body>
+</html>
